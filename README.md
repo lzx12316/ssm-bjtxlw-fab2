@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · ssm班级同学录网站-java毕业设计**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/11.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/11.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -21,7 +20,7 @@
 <p>项目采用前后端分离的接口式设计思路，后端基于 Spring + Spring MVC + MyBatis-Plus 构建，持久层使用 MyBatis-Plus 简化单表操作，数据库连接由 Druid 连接池统一管理，接口以 RESTful 风格对外提供数据服务。系统面向已毕业或在校的班级同学、校友以及平台管理员，用于沉淀班级通讯信息、发布班级公告、展示校友风采、组织聚会报名并支持在线交流，适用于班级、院系、同学会等中小型组织的校友联络场景。</p>
 <h2>技术架构</h2>
 <p>系统整体采用分层架构，自上而下划分为表现层、控制层、业务层与持久层，各层职责清晰、低耦合。</p>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <p><strong>后端架构</strong></p>
 <ul>
 <li>表现层：由 Spring MVC 承担，通过 <code>@Controller</code> / <code>@RequestMapping</code> 等注解暴露接口，各业务控制器按领域划分，包括 <code>UserController</code>、<code>YonghuController</code>、<code>GonggaoxinxiController</code>、<code>XiaoyoufengcaiController</code>、<code>ForumController</code>、<code>JuhuibaomingController</code>、<code>TongxueluController</code>、<code>ChatController</code>、<code>ConfigController</code>、<code>FileController</code>、<code>CommonController</code>。</li>
@@ -113,23 +112,23 @@
 <h2>六、功能模块截图</h2>
 <h3>后台管理端</h3>
 <h4>页面-登录</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="页面-登录"></a></p>
+<p><img src="images/02.jpg" alt="页面-登录"></p>
 <h4>页面-公告信息</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="页面-公告信息"></a></p>
+<p><img src="images/03.jpg" alt="页面-公告信息"></p>
 <h4>页面-聚会报名</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="页面-聚会报名"></a></p>
+<p><img src="images/04.jpg" alt="页面-聚会报名"></p>
 <h4>页面-客服聊天</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="页面-客服聊天"></a></p>
+<p><img src="images/05.jpg" alt="页面-客服聊天"></p>
 <h4>页面-论坛</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="页面-论坛"></a></p>
+<p><img src="images/06.jpg" alt="页面-论坛"></p>
 <h4>页面-同学录</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="页面-同学录"></a></p>
+<p><img src="images/07.jpg" alt="页面-同学录"></p>
 <h4>页面-校友风采</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="页面-校友风采"></a></p>
+<p><img src="images/08.jpg" alt="页面-校友风采"></p>
 <h4>页面-用户</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="页面-用户"></a></p>
+<p><img src="images/09.jpg" alt="页面-用户"></p>
 <h4>页面-用户</h4>
-<p><a href="https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="页面-用户"></a></p>
+<p><img src="images/10.jpg" alt="页面-用户"></p>
 
 ---
 
@@ -138,9 +137,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | ssm班级同学录网站-java毕业设计 |
-| 运行截图 | 本文 10 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github](https://geekcode.top/archives/ssm%E7%8F%AD%E7%BA%A7%E5%90%8C%E5%AD%A6%E5%BD%95%E7%BD%91%E7%AB%99-java%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 10 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
